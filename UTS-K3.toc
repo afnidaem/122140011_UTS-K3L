@@ -1,0 +1,18 @@
+\babel@toc {bahasa}{}\relax 
+\contentsline {section}{\numberline {1}Konsep dan Peran K3L}{2}{}%
+\contentsline {subsection}{\numberline {1.1}Deskripsi Situasi}{2}{}%
+\contentsline {subsection}{\numberline {1.2}Analisis Konsep K3L}{2}{}%
+\contentsline {subsection}{\numberline {1.3}Peran K3L di Industri}{2}{}%
+\contentsline {subsection}{\numberline {1.4}Strategi Komunikasi}{3}{}%
+\contentsline {section}{\numberline {2}Regulasi dan Standar K3L}{4}{}%
+\contentsline {subsection}{\numberline {2.1}Analisis Keterkaitan Regulasi}{4}{}%
+\contentsline {subsection}{\numberline {2.2}Langkah Perbaikan Sistem}{4}{}%
+\contentsline {subsection}{\numberline {2.3}Peran Komunikasi dan Pelatihan}{4}{}%
+\contentsline {section}{\numberline {3}Identifikasi Bahaya dan Analisis Risiko}{6}{}%
+\contentsline {subsection}{\numberline {3.1}Identifikasi Jenis Bahaya}{6}{}%
+\contentsline {subsection}{\numberline {3.2}Analisis Risiko}{7}{}%
+\contentsline {subsection}{\numberline {3.3}Alat Bantu Identifikasi Bahaya}{10}{}%
+\contentsline {section}{\numberline {4}Penerapan SOP dan Sikap Akademik}{12}{}%
+\contentsline {subsection}{\numberline {4.1}Rancangan Singkat SOP}{12}{}%
+\contentsline {subsection}{\numberline {4.2}Sikap Akademik dan Komunikatif}{12}{}%
+\contentsline {section}{Daftar Pustaka}{13}{}%
